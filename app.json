@@ -27,7 +27,6 @@
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "permissions": [
-        "android.permission.CAMERA",
         "android.permission.CAMERA"
       ],
       "package": "com.anonymous.vehicledetection"
@@ -43,7 +42,24 @@
           "cameraPermissionText": "Allow Vehicle Detection to access your camera.",
           "enableMicrophonePermission": false
         }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26,
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b0881ddb-4b1a-48c9-bd2a-0697809fb1d4"
+      }
+    }
   }
 }

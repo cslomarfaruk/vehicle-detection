@@ -22,7 +22,7 @@ export default function AboutScreen() {
       </View>
 
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Supported Classes</Text>
+        <Text style={styles.sectionTitle}>Supported Vehicles</Text>
         <View style={styles.tagsContainer}>
           {['Auto', 'Bike', 'Bus', 'CNG', 'Car', 'Truck'].map(c => (
             <View key={c} style={styles.tag}>
@@ -31,7 +31,7 @@ export default function AboutScreen() {
           ))}
         </View>
       </View>
-      
+
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Privacy Note</Text>
         <Text style={Typography.body}>

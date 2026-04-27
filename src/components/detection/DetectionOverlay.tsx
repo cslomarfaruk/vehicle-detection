@@ -37,9 +37,8 @@ export default function DetectionOverlay({ isActive, getFrame }: Props) {
       } catch (e) {
         console.error(e);
       }
-      
+
       if (isRunning.current) {
-        // Decreased to 300ms for a more 'live' feel. 
         setTimeout(loop, 300);
       }
     };
